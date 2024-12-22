@@ -37,3 +37,28 @@ Notice how Hello World!! is in quotation marks. This is because Hello World!! is
 >> ## CONDITIONALS
 * == --> To compare two values you must use ==.
 Example: `x= "Dog"` and `y="cat"` and `z="Dog"` `print(x==y)` `print(x==z)` Output: `False` and `True`
+* != --> To check if two variables are not equal to each other must use !=.
+Example: `x= "Dog"` and `y="cat"` and `z="Dog"` `print(x!=y)` `print(x!=z)` Output: `True` and `False`
+* <= --> To check if one value is less than  and equal to other.
+* >= --> To check if one value is grater than and equal to other.
+* < --> To check if one value is less than to other.
+* > --> To check if one value is grater than to other.
+
+>> ## LOGICAL  OPERATORS
+* `and` --> Check if both are True
+x= True
+y= False
+z= True
+print(x and y)
+print (x and z)
+* `or`  --> Check if one or other is True
+x= True
+y= False
+z= False
+print(x or y)
+print (y or z)
+* `not` --> Check if the opposite is True
+x= True
+y= False
+print(not x)
+print (not y)
