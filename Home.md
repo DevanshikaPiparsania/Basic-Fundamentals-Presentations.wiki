@@ -117,4 +117,43 @@ Output:
 `print(addFirstNNums(5))`
 
 >> ## LIST
+* List are used to store data. for wxample if you want to store the ages of 10 people you could use a list to store it.
 
+`# Storing the ages of people `
+`ages  = [10,15,20,25,30,35,40,45,50,55]`
+
+* You can also index into an array to gets specific numbers. Indexes stars from 0. for example, in the list above the index of 0 is 10, index of 1 is 15, index of two is 20,....,index of nine is 55
+
+`print(ages[0]) # Return the value from index 0`
+
+`print(ages[9]) # Return the value from index 9`
+
+* These are the most important list function
+
+`nums = [1,2,3,4,5]`
+
+`nums.append(6) # add 6 to the end of the list`
+
+`print("append() add 6 to the end ", nums)`
+
+`nums.insert(2,9) # Add 9 to the index of 2`
+
+`print("insert() add 9 to the index of 2",nums)`
+
+`nums.remove(3) #Remove first occurance of 3 from the list`
+
+`print("remove() removes 3",nums)`
+
+`removed =nums.pop(0) # Removed items at index of 3 and return the value popped `
+
+`print("pop() removes index 0", nums,"removed val:",removed)`
+
+`numOfVal = nums.count(3) # Returns number of time 3 occurs in the list`
+
+`print("count() count of 3", numOfVal)`
+
+`lenOfList = len(nums) # Returns the length of the list`
+
+`print("len() length of the list", lenOfList)`
+
+* The function were append(), insert(),remove(),pop(),count(),len() if you ever need more function search up the functionality you want on google
