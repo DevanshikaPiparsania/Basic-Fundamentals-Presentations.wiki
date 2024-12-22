@@ -39,10 +39,10 @@ Notice how Hello World!! is in quotation marks. This is because Hello World!! is
 Example: `x= "Dog"` and `y="cat"` and `z="Dog"` `print(x==y)` `print(x==z)` Output: `False` and `True`
 * != --> To check if two variables are not equal to each other must use !=.
 Example: `x= "Dog"` and `y="cat"` and `z="Dog"` `print(x!=y)` `print(x!=z)` Output: `True` and `False`
-* <= --> To check if one value is less than  and equal to other.
-* >= --> To check if one value is grater than and equal to other.
-* < --> To check if one value is less than to other.
-* > --> To check if one value is grater than to other.
+* (<=) --> To check if one value is less than  and equal to other.
+* (>=) --> To check if one value is grater than and equal to other.
+* (<) --> To check if one value is less than to other.
+* (>) --> To check if one value is grater than to other.
 
 >> ## LOGICAL  OPERATORS
 * `and` --> Check if both are True
@@ -71,3 +71,27 @@ print (not y)
 Output:
 `False`
 `True`
+
+>> ## LOOPS
+*  Create a variable (in this case i) and give it a range (start value, end value+1, add_value for each time)
+*  It will keep looping again and again adding the add_value each time 
+*  everything that is intended is in the loop
+`for i in range(0,51,1): print(2**i)`
+
+* You can also just print out i (notice the how the add_value defaults to 1 and the start_value defaults to 0
+`for i in range(10):`
+ `print(i)`
+
+* While loop
+`myAge =  0`
+
+`while 0<=myAge<=5:`
+
+  `print("I am "+str(myAge)+" years old")`
+
+  `myAge+=1`
+
+* But while loop are not always fun. While loop can easily go on forever. That is why it is every important that the condition keeps changing and will **STOP** at some point of time. 
+* In the example above the moment age exceed 5 the while loop would stop. if i did not increment my age by 1 each time it would have gone forever.
+
+>> ## FUNCTIONS
