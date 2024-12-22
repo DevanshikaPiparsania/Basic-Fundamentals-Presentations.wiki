@@ -95,3 +95,26 @@ Output:
 * In the example above the moment age exceed 5 the while loop would stop. if i did not increment my age by 1 each time it would have gone forever.
 
 >> ## FUNCTIONS
+
+* Functions are a way to organize and reuse code. For example if i wanted to add the first n numbers for any number n, I could use a function to reuse the code. Here is the Syntax:
+
+* The numbers in the paranthesis is a parameter which you will call
+
+`def addFirstNNums(n):`
+
+ `sum = 0`
+
+ `for i in range(n+1):`
+
+  `sum = sum + i # you can write this as sum+=n as well`
+
+ `return sum # give the value back out of the function`
+
+`#functions dont run unless they are called `
+
+`print(addFirstNNums(10))`
+
+`print(addFirstNNums(5))`
+
+>> ## LIST
+
