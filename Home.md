@@ -18,7 +18,7 @@ Notice how Hello World!! is in quotation marks. This is because Hello World!! is
 * Float: decimal number
 * String: A sequence of character surrounded with quotation marks
 
-``msg = "Hello World!!"`
+`msg = "Hello World!!"`
 
 `print(msg)`
 
@@ -33,5 +33,4 @@ Notice how Hello World!! is in quotation marks. This is because Hello World!! is
 `balance = 25000.25`
 
 `print("You have"+str(balance)+"balance left in your bank account")`
-`
 
