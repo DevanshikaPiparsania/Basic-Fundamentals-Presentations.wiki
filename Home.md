@@ -35,3 +35,5 @@ Notice how Hello World!! is in quotation marks. This is because Hello World!! is
 `print("You have"+str(balance)+"balance left in your bank account")`
 
 >> ## CONDITIONALS
+* == --> To compare two values you must use ==.
+Example: `x= "Dog"` and `y="cat"` and `z="Dog"` `print(x==y)` `print(x==z)` Output: `False` and `True`
