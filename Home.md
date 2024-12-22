@@ -51,14 +51,23 @@ y= False
 z= True
 print(x and y)
 print (x and z)
+Output: 
+`False`
+`True`
 * `or`  --> Check if one or other is True
 x= True
 y= False
 z= False
 print(x or y)
 print (y or z)
+Output:
+`True`
+`False`
 * `not` --> Check if the opposite is True
 x= True
 y= False
 print(not x)
 print (not y)
+Output:
+`False`
+`True`
