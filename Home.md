@@ -157,3 +157,15 @@ Output:
 `print("len() length of the list", lenOfList)`
 
 * The function were append(), insert(),remove(),pop(),count(),len() if you ever need more function search up the functionality you want on google
+
+>> ## SORTING 
+* Another important algorithm that we can learn about is sorting.
+* Say we have a list:[1,5,2,4,5,7], How do we sort this list to  [1,2,4,5,5,7]?
+* Here is the pseudo code (or the algorithm written in plain english) for selection sort:
+
+For an array of N elements 
+
+* Go through 0->n-1 elements and find smallest, move smallest value to 0th index.
+* Go through remaining elements 1->n-1  and find smallest, move smallest value to 1st index.
+* ...................
+* Go through remaining elements n-2 -> n-1 and find smallest, move smallest value to n-1th index.
