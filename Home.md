@@ -169,3 +169,7 @@ For an array of N elements
 * Go through remaining elements 1->n-1  and find smallest, move smallest value to 1st index.
 * ...................
 * Go through remaining elements n-2 -> n-1 and find smallest, move smallest value to n-1th index.
+>> ## DICTIONARIES
+
+Dictionaries are also an another way to store an information. A dictionary in python is very similar to a dictionary in real life.
+In real dictionary you can look up for a word to find a  meaning but in a python dictionary you look up a key to find the value. For example for the ages example above we make the key the name of the person and the value the age. 
